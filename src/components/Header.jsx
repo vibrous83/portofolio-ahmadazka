@@ -1,6 +1,7 @@
 import { Component } from "react";
+import { FaBars, FaTimes } from "react-icons/fa";
 import ParticlesBg from "./ParticlesBg";
-import "../../index.css";
+import "../index.css";
 import FotoFormal from "../assets/FotoFormal.jpg";
 
 const SECTIONS = [
@@ -15,8 +16,10 @@ const SECTIONS = [
 class Header extends Component {
     constructor(props) {
         super(props);
-        this.state = { active: "home" };
+        this.state = { active: "home", menuOpen: false };
         this.observer = null;
+        this.toggleMenu = this.toggleMenu.bind(this);
+        this.closeMenu = this.closeMenu.bind(this);
     }
 
     componentDidMount() {
@@ -30,6 +33,14 @@ class Header extends Component {
 
     componentWillUnmount() {
         if (this.observer) this.observer.disconnect();
+    }
+
+    toggleMenu() {
+        this.setState((s) => ({ menuOpen: !s.menuOpen }));
+    }
+
+    closeMenu() {
+        this.setState({ menuOpen: false });
     }
 
     startSpy() {
@@ -56,19 +67,34 @@ class Header extends Component {
         if (!this.props.data) return null;
 
         const { name, summary } = this.props.data;
-        const { active } = this.state;
+        const { active, menuOpen } = this.state;
 
         return (
             <header id="home">
                 <ParticlesBg />
 
                 <nav className="nav-wrap">
-                    <ul>
+                    <div className="nav-bar">
+                        <a className="nav-brand" href="#home" onClick={this.closeMenu}>
+                            {name}
+                        </a>
+                        <button
+                            className="nav-toggle"
+                            aria-label="Toggle menu"
+                            aria-expanded={menuOpen}
+                            onClick={this.toggleMenu}
+                        >
+                            {menuOpen ? <FaTimes /> : <FaBars />}
+                        </button>
+                    </div>
+
+                    <ul className={menuOpen ? "open" : ""}>
                         {SECTIONS.map(({ id, label }) => (
                             <li key={id}>
                                 <a
                                     href={`#${id}`}
                                     className={active === id ? "active" : ""}
+                                    onClick={this.closeMenu}
                                 >
                                     {label}
                                 </a>

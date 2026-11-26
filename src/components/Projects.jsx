@@ -1,5 +1,5 @@
 import { Component } from "react";
-import { FaGithub, FaTimes, FaImage } from "react-icons/fa";
+import { FaGithub, FaTimes, FaImage, FaExternalLinkAlt} from "react-icons/fa";
 import Reveal from "./Reveal";
 
 class Projects extends Component {
@@ -78,6 +78,16 @@ class Projects extends Component {
                                         >
                                             View Details
                                         </button>
+                                        {project.live && (
+                                        <a
+                                                className="btn btn-outline"
+                                                href={project.live}
+                                                target="_blank"
+                                                rel="noreferrer"
+                                            >
+                                                <FaExternalLinkAlt /> Live
+                                        </a>
+                                        )}
                                         <a
                                             className="btn btn-outline"
                                             href={project.github}
@@ -141,14 +151,26 @@ class Projects extends Component {
                                     </>
                                 )}
 
-                                <a
-                                    className="btn btn-primary modal-github"
-                                    href={selected.github}
-                                    target="_blank"
-                                    rel="noreferrer"
-                                >
-                                    <FaGithub /> View on GitHub
-                                </a>
+                                <div className="modal-actions">
+                                    {selected.live && (
+                                        <a
+                                            className="btn btn-primary"
+                                            href={selected.live}
+                                            target="_blank"
+                                            rel="noreferrer"
+                                        >
+                                            <FaExternalLinkAlt /> Live Demo
+                                        </a>
+                                    )}
+                                        <a
+                                            className="btn btn-outline"
+                                            href={selected.github}
+                                            target="_blank"
+                                            rel="noreferrer"
+                                        >
+                                            <FaGithub /> View on GitHub
+                                        </a>
+                                </div>
                             </div>
                         </div>
                     </div>

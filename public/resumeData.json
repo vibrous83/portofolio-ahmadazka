@@ -24,15 +24,15 @@
             }
         ],
         "technicalSkills": [
-            "PHP", "React", "Node JS", "Laravel", "Python", "Java", "Flutter",
-            "JavaScript", "Bootstrap", "Tailwind", "MySQL", "REST API", "HTML", "CSS"
+            "PHP", "React", "Node JS", "Express JS", "Laravel", "Python", "Java", "Flutter",
+            "JavaScript", "Bootstrap", "Tailwind", "MySQL", "PostgreSQL", "REST API", "HTML", "CSS"
         ],
         "softSkills": [
             "Leadership", "Problem Solving", "Critical Thinking",
             "Time Management", "Teamwork", "Adaptability"
         ],
         "tools": [
-            "Visual Studio Code", "Looker Studio", "Git", "GitHub", "Google Colab",
+            "Visual Studio Code", "Looker Studio", "Git", "GitHub", "Google Colab", "Android Studio",
             "Power BI", "Excel", "Canva", "Figma", "TensorFlow", "Postman"
         ]
     },
@@ -143,17 +143,25 @@
             "image": "./app4.png",
             "github": "https://github.com/vibrous83/Employee-Attendance-Management-System/",
             "description": "Developed a web-based employee attendance management system to simplify daily attendance recording and employee attendance monitoring within a company. The system provides two user roles: Admin and Employee, each with different access permissions and functionalities.",
-            "tech": ["PHP", "MySQL", "JavaScript", "Bootstrap"],
+            "tech": ["React", "PHP", "MySQL", "Bootstrap"],
             "insights": [
                 "Developed CRUD (Create, Read, Update, Delete) functionality for managing employee data and attendance records.",
                 "Developed employee attendance features, including clock-in, clock-out, leave requests, and sick leave submissions.",
                 "Enabled employees to track attendance records, view attendance history, and monitor attendance statistics.",
                 "Provided administrators with employee data management, attendance monitoring, leave management, and attendance report generation."
             ],
-            "outcome": "Successfully developed a centralized attendance management system that helps administrators manage employee attendance records and enables employees to record and monitor their daily attendance more efficiently."
+            "outcome": "Successfully developed a centralized attendance management system that helps administrators manage employee attendance records and enables employees to record and monitor their daily attendance more efficiently.",
+            "live": "https://absensiypi.wuaze.com/"
         }
     ],
     "certificates": [
+        {
+            "title": "Backend - Node JS",
+            "issuer": "MySkill",
+            "date": "November 2026",
+            "image": "./Sertif8.jpg",
+            "link": "https://storage.googleapis.com/myskill-v2-certificates/topic-pCA2vAxIyd3uXeiqV3wK/AC42xcCTIHhQXHi1uuyaMBFxzEf1-oAxE7FizYIxtoZ9QThKl.pdf"
+        },
         {
             "title": "Frontend - React",
             "issuer": "MySkill",

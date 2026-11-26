@@ -1,9 +1,9 @@
-import Header from "./Portofolio/components/Header";
-import About from "./Portofolio/components/About";
-import Experience from "./Portofolio/components/Experience";
-import Projects from "./Portofolio/components/Projects";
-import Certificates from "./Portofolio/components/Certificates";
-import Contacts from "./Portofolio/components/Contacts";
+import Header from "./components/Header";
+import About from "./components/About";
+import Experience from "./components/Experience";
+import Projects from "./components/Projects";
+import Certificates from "./components/Certificates";
+import Contacts from "./components/Contacts";
 
 import { Component } from "react";
 import ReactGA from "react-ga4";

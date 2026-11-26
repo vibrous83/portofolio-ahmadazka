@@ -3,7 +3,7 @@ import Reveal from "./Reveal";
 
 //logo
 import {FaPhp, FaReact, FaNodeJs, FaLaravel, FaPython, FaJava, FaJs, FaBootstrap, FaHtml5, FaCss3Alt} from "react-icons/fa";
-import {SiTailwindcss, SiMysql, SiFlutter} from "react-icons/si";
+import {SiTailwindcss, SiMysql, SiFlutter, SiExpress, SiPostgresql} from "react-icons/si";
 import { TbApi } from "react-icons/tb";
 import logoUnsri from "../assets/unsri.png";
 
@@ -11,6 +11,8 @@ const skillIcons = {
     "PHP": { icon: <FaPhp />, color: "#777BB4" },
     "React": { icon: <FaReact />, color: "#61DAFB" },
     "Node JS": { icon: <FaNodeJs />, color: "#68A063" },
+    "Express JS": { icon: <SiExpress />, color: "#E5E7EB" },
+    "PostgreSQL": { icon: <SiPostgresql />, color: "#5B9BD5" },
     "Laravel": { icon: <FaLaravel />, color: "#FF2D20" },
     "Python": { icon: <FaPython />, color: "#4B8BBE" },
     "Java": { icon: <FaJava />, color: "#F89820" },
